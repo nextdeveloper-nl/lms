@@ -21,7 +21,7 @@ use NextDeveloper\LMS\Database\Models\HomeworkAnswers;
  */
 class AbstractHomeworkAnswersService
 {
-    public static function get(HomeworkAnswersQueryFilter $filter = null, array $params = []) : Collection|LengthAwarePaginator
+    public static function get(?HomeworkAnswersQueryFilter $filter = null, array $params = []) : Collection|LengthAwarePaginator
     {
         $enablePaginate = array_key_exists('paginate', $params);
 

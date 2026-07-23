@@ -21,7 +21,7 @@ use NextDeveloper\LMS\Database\Models\Questions;
  */
 class AbstractQuestionsService
 {
-    public static function get(QuestionsQueryFilter $filter = null, array $params = []) : Collection|LengthAwarePaginator
+    public static function get(?QuestionsQueryFilter $filter = null, array $params = []) : Collection|LengthAwarePaginator
     {
         $enablePaginate = array_key_exists('paginate', $params);
 

@@ -24,7 +24,7 @@ class sHomeworkUpdatedEvent
      */
     protected $timestamp = null;
 
-    public function __construct(Homework $model = null)
+    public function __construct(?Homework $model = null)
     {
         $this->_model = $model;
     }

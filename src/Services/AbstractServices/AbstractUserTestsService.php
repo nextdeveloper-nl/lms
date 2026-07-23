@@ -21,7 +21,7 @@ use NextDeveloper\LMS\Database\Models\UserTests;
  */
 class AbstractUserTestsService
 {
-    public static function get(UserTestsQueryFilter $filter = null, array $params = []) : Collection|LengthAwarePaginator
+    public static function get(?UserTestsQueryFilter $filter = null, array $params = []) : Collection|LengthAwarePaginator
     {
         $enablePaginate = array_key_exists('paginate', $params);
 

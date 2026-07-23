@@ -24,7 +24,7 @@ class sUserTestsRestoredEvent
      */
     protected $timestamp = null;
 
-    public function __construct(UserTests $model = null)
+    public function __construct(?UserTests $model = null)
     {
         $this->_model = $model;
     }

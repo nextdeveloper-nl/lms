@@ -24,7 +24,7 @@ class sTestsUpdatedEvent
      */
     protected $timestamp = null;
 
-    public function __construct(Tests $model = null)
+    public function __construct(?Tests $model = null)
     {
         $this->_model = $model;
     }

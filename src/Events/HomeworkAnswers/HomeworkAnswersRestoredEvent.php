@@ -24,7 +24,7 @@ class sHomeworkAnswersRestoredEvent
      */
     protected $timestamp = null;
 
-    public function __construct(HomeworkAnswers $model = null)
+    public function __construct(?HomeworkAnswers $model = null)
     {
         $this->_model = $model;
     }

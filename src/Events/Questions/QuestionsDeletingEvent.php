@@ -24,7 +24,7 @@ class sQuestionsDeletingEvent
      */
     protected $timestamp = null;
 
-    public function __construct(Questions $model = null)
+    public function __construct(?Questions $model = null)
     {
         $this->_model = $model;
     }
