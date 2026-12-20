@@ -7,10 +7,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'Courses\CoursesController@index');
                 Route::get('/actions', 'Courses\CoursesController@getActions');
 
-                Route::get('{lms_courses}/tags ', 'Courses\CoursesController@tags');
-                Route::post('{lms_courses}/tags ', 'Courses\CoursesController@saveTags');
-                Route::get('{lms_courses}/addresses ', 'Courses\CoursesController@addresses');
-                Route::post('{lms_courses}/addresses ', 'Courses\CoursesController@saveAddresses');
+                Route::get('{lms_courses}/tags', 'Courses\CoursesController@tags');
+                Route::post('{lms_courses}/tags', 'Courses\CoursesController@saveTags');
+                Route::get('{lms_courses}/addresses', 'Courses\CoursesController@addresses');
+                Route::post('{lms_courses}/addresses', 'Courses\CoursesController@saveAddresses');
 
                 Route::get('/{lms_courses}/{subObjects}', 'Courses\CoursesController@relatedObjects');
                 Route::get('/{lms_courses}', 'Courses\CoursesController@show');
@@ -28,10 +28,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'Homework\HomeworkController@index');
                 Route::get('/actions', 'Homework\HomeworkController@getActions');
 
-                Route::get('{lms_homework}/tags ', 'Homework\HomeworkController@tags');
-                Route::post('{lms_homework}/tags ', 'Homework\HomeworkController@saveTags');
-                Route::get('{lms_homework}/addresses ', 'Homework\HomeworkController@addresses');
-                Route::post('{lms_homework}/addresses ', 'Homework\HomeworkController@saveAddresses');
+                Route::get('{lms_homework}/tags', 'Homework\HomeworkController@tags');
+                Route::post('{lms_homework}/tags', 'Homework\HomeworkController@saveTags');
+                Route::get('{lms_homework}/addresses', 'Homework\HomeworkController@addresses');
+                Route::post('{lms_homework}/addresses', 'Homework\HomeworkController@saveAddresses');
 
                 Route::get('/{lms_homework}/{subObjects}', 'Homework\HomeworkController@relatedObjects');
                 Route::get('/{lms_homework}', 'Homework\HomeworkController@show');
@@ -49,10 +49,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'HomeworkAnswers\HomeworkAnswersController@index');
                 Route::get('/actions', 'HomeworkAnswers\HomeworkAnswersController@getActions');
 
-                Route::get('{lms_homework_answers}/tags ', 'HomeworkAnswers\HomeworkAnswersController@tags');
-                Route::post('{lms_homework_answers}/tags ', 'HomeworkAnswers\HomeworkAnswersController@saveTags');
-                Route::get('{lms_homework_answers}/addresses ', 'HomeworkAnswers\HomeworkAnswersController@addresses');
-                Route::post('{lms_homework_answers}/addresses ', 'HomeworkAnswers\HomeworkAnswersController@saveAddresses');
+                Route::get('{lms_homework_answers}/tags', 'HomeworkAnswers\HomeworkAnswersController@tags');
+                Route::post('{lms_homework_answers}/tags', 'HomeworkAnswers\HomeworkAnswersController@saveTags');
+                Route::get('{lms_homework_answers}/addresses', 'HomeworkAnswers\HomeworkAnswersController@addresses');
+                Route::post('{lms_homework_answers}/addresses', 'HomeworkAnswers\HomeworkAnswersController@saveAddresses');
 
                 Route::get('/{lms_homework_answers}/{subObjects}', 'HomeworkAnswers\HomeworkAnswersController@relatedObjects');
                 Route::get('/{lms_homework_answers}', 'HomeworkAnswers\HomeworkAnswersController@show');
@@ -70,10 +70,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'Tests\TestsController@index');
                 Route::get('/actions', 'Tests\TestsController@getActions');
 
-                Route::get('{lms_tests}/tags ', 'Tests\TestsController@tags');
-                Route::post('{lms_tests}/tags ', 'Tests\TestsController@saveTags');
-                Route::get('{lms_tests}/addresses ', 'Tests\TestsController@addresses');
-                Route::post('{lms_tests}/addresses ', 'Tests\TestsController@saveAddresses');
+                Route::get('{lms_tests}/tags', 'Tests\TestsController@tags');
+                Route::post('{lms_tests}/tags', 'Tests\TestsController@saveTags');
+                Route::get('{lms_tests}/addresses', 'Tests\TestsController@addresses');
+                Route::post('{lms_tests}/addresses', 'Tests\TestsController@saveAddresses');
 
                 Route::get('/{lms_tests}/{subObjects}', 'Tests\TestsController@relatedObjects');
                 Route::get('/{lms_tests}', 'Tests\TestsController@show');
@@ -91,10 +91,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'Questions\QuestionsController@index');
                 Route::get('/actions', 'Questions\QuestionsController@getActions');
 
-                Route::get('{lms_questions}/tags ', 'Questions\QuestionsController@tags');
-                Route::post('{lms_questions}/tags ', 'Questions\QuestionsController@saveTags');
-                Route::get('{lms_questions}/addresses ', 'Questions\QuestionsController@addresses');
-                Route::post('{lms_questions}/addresses ', 'Questions\QuestionsController@saveAddresses');
+                Route::get('{lms_questions}/tags', 'Questions\QuestionsController@tags');
+                Route::post('{lms_questions}/tags', 'Questions\QuestionsController@saveTags');
+                Route::get('{lms_questions}/addresses', 'Questions\QuestionsController@addresses');
+                Route::post('{lms_questions}/addresses', 'Questions\QuestionsController@saveAddresses');
 
                 Route::get('/{lms_questions}/{subObjects}', 'Questions\QuestionsController@relatedObjects');
                 Route::get('/{lms_questions}', 'Questions\QuestionsController@show');
@@ -112,10 +112,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'Answers\AnswersController@index');
                 Route::get('/actions', 'Answers\AnswersController@getActions');
 
-                Route::get('{lms_answers}/tags ', 'Answers\AnswersController@tags');
-                Route::post('{lms_answers}/tags ', 'Answers\AnswersController@saveTags');
-                Route::get('{lms_answers}/addresses ', 'Answers\AnswersController@addresses');
-                Route::post('{lms_answers}/addresses ', 'Answers\AnswersController@saveAddresses');
+                Route::get('{lms_answers}/tags', 'Answers\AnswersController@tags');
+                Route::post('{lms_answers}/tags', 'Answers\AnswersController@saveTags');
+                Route::get('{lms_answers}/addresses', 'Answers\AnswersController@addresses');
+                Route::post('{lms_answers}/addresses', 'Answers\AnswersController@saveAddresses');
 
                 Route::get('/{lms_answers}/{subObjects}', 'Answers\AnswersController@relatedObjects');
                 Route::get('/{lms_answers}', 'Answers\AnswersController@show');
@@ -133,10 +133,10 @@ Route::prefix('lms')->group(
                 Route::get('/', 'UserTests\UserTestsController@index');
                 Route::get('/actions', 'UserTests\UserTestsController@getActions');
 
-                Route::get('{lms_user_tests}/tags ', 'UserTests\UserTestsController@tags');
-                Route::post('{lms_user_tests}/tags ', 'UserTests\UserTestsController@saveTags');
-                Route::get('{lms_user_tests}/addresses ', 'UserTests\UserTestsController@addresses');
-                Route::post('{lms_user_tests}/addresses ', 'UserTests\UserTestsController@saveAddresses');
+                Route::get('{lms_user_tests}/tags', 'UserTests\UserTestsController@tags');
+                Route::post('{lms_user_tests}/tags', 'UserTests\UserTestsController@saveTags');
+                Route::get('{lms_user_tests}/addresses', 'UserTests\UserTestsController@addresses');
+                Route::post('{lms_user_tests}/addresses', 'UserTests\UserTestsController@saveAddresses');
 
                 Route::get('/{lms_user_tests}/{subObjects}', 'UserTests\UserTestsController@relatedObjects');
                 Route::get('/{lms_user_tests}', 'UserTests\UserTestsController@show');
@@ -210,10 +210,10 @@ Route::prefix('lms')->group(
             function () {
                 Route::get('/', 'Courses\CoursesController@index');
 
-                Route::get('{lms_courses}/tags ', 'Courses\CoursesController@tags');
-                Route::post('{lms_courses}/tags ', 'Courses\CoursesController@saveTags');
-                Route::get('{lms_courses}/addresses ', 'Courses\CoursesController@addresses');
-                Route::post('{lms_courses}/addresses ', 'Courses\CoursesController@saveAddresses');
+                Route::get('{lms_courses}/tags', 'Courses\CoursesController@tags');
+                Route::post('{lms_courses}/tags', 'Courses\CoursesController@saveTags');
+                Route::get('{lms_courses}/addresses', 'Courses\CoursesController@addresses');
+                Route::post('{lms_courses}/addresses', 'Courses\CoursesController@saveAddresses');
 
                 Route::get('/{lms_courses}/{subObjects}', 'Courses\CoursesController@relatedObjects');
                 Route::get('/{lms_courses}', 'Courses\CoursesController@show');
